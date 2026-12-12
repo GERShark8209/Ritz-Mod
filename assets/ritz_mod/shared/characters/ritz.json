@@ -1,0 +1,95 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-40, 60],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Ritz Ritz Sing LEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-30, 60],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Ritz Ritz Sing RIGHT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-43, 60],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Ritz Ritz Sing UP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-43, 60],
+			"anim": "hey",
+			"fps": 24,
+			"name": "Ritz Ritz Hey",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [-30, 60],
+			"anim": "singRIGHT-loop",
+			"fps": 24,
+			"name": "Ritz Ritz Sing RIGHT",
+			"indices": [15, 16, 17, 18]
+		},
+		{
+			"loop": true,
+			"offsets": [-9, 10],
+			"anim": "singLEFT-loop",
+			"fps": 24,
+			"name": "Ritz Ritz Sing LEFT",
+			"indices": [12, 13, 14, 15]
+		},
+		{
+			"loop": false,
+			"offsets": [-30, 60],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Ritz Ritz Sing DOWN",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [-43, 60],
+			"anim": "singUP-loop",
+			"fps": 24,
+			"name": "Ritz Ritz Sing UP",
+			"indices": [56, 57, 58, 59]
+		},
+		{
+			"loop": false,
+			"offsets": [-45, 60],
+			"anim": "idle-loop",
+			"fps": 24,
+			"name": "Ritz Ritz Idle Dance",
+			"indices": [10, 11, 12, 12]
+		},
+		{
+			"offsets": [-46, 60],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": true,
+			"name": "Ritz Ritz Idle Dance"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/ritz",
+	"position": [-220, 200],
+	"healthicon": "ritz",
+	"flip_x": false,
+	"healthbar_colors": [255, 102, 32],
+	"camera_position": [0, 0],
+	"sing_duration": 6.1,
+	"scale": 0.65,
+	"_editor_isPlayer": false
+}
